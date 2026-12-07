@@ -8,9 +8,9 @@
 
 正式版已上线Microsoft Edge扩展商店
 
-官方下载地址：https://microsoftedge.microsoft.com/addons/detail/chfgebleelcbdnahedlmfbndcdbofkfh
+Edge版安装地址： [Microsoft Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/chfgebleelcbdnahedlmfbndcdbofkfh) 
 
-离线包下载地址：[https://github.com/emomooi/author-toolkit-releases/releases)
+Chrome版下载地址：[离线包下载](https://github.com/emomooi/author-toolkit-releases/releases)
 
 -  十七个搜索引擎批量抓取
 -  一键跳转投诉平台并自动填表
