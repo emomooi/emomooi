@@ -26,9 +26,7 @@ Chrome版下载地址：[离线包下载](https://github.com/emomooi/author-tool
 
 ## 支持我
 
-如果我的工具对你有帮助，欢迎在爱发电支持：
-
-https://afdian.com/a/emomooi
+如果我的工具对你有帮助，欢迎在[爱发电](https://afdian.com/a/emomooi)支持
 
 ## 联系
 
