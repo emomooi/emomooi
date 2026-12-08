@@ -33,4 +33,3 @@ Chrome版离线包下载地址：  [离线包下载](https://github.com/emomooi/
 ## 联系
 
 - 邮箱：novelhelper@163.com
-- 爱发电：https://afdian.com/a/emomooi
